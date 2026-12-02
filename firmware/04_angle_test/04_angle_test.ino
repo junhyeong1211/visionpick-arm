@@ -1,7 +1,7 @@
 // ============================================================
-// 06_angle_test.ino   (폴더 이름도 06_angle_test)
+// 04_angle_test.ino   (폴더 이름도 04_angle_test)
 // 목적: 각도(도) → 펄스(us) 변환 함수 angleToPulse() + 각도로 관절 움직이기
-// 날짜: 2026-11-29
+// 날짜: 2026-11-29 (12/02 그리퍼 g 명령 추가)
 // 보정값: docs/calibration.md (2026-11-29 실측)
 // 하드웨어: Arduino UNO + PCA9685(0x40, 50Hz), CH0~CH4 = J1~J5
 // 시리얼: 115200, 줄 끝 New Line
@@ -88,7 +88,7 @@ void setup() {
   for (int c = 0; c < 4; c++) { setRaw(c, angleToPulse(c, HOME_DEG[c])); delay(500); }
   setRaw(4, GRIP_OPEN);
   selfTest();
-  Serial.println("준비 완료.  예) a1 45  (J1을 45도로)   h (HOME)   p (상태)");
+  Serial.println("준비 완료.  예) a1 45 (J1을 45도로) / g 1300 (그리퍼) / h (HOME) / p (상태)");
   printState();
 }
 
@@ -107,12 +107,16 @@ void loop() {
     Serial.print("deg = "); Serial.print(p); Serial.println("us");
     moveTo(j, p);
     printState();
+  } else if (cmd.charAt(0) == 'g') {       // g <펄스>  그리퍼(J5)
+    int us = cmd.substring(1).toInt();
+    moveTo(4, us);                          // 1100~1360으로 자동 제한
+    Serial.print("J5 -> "); Serial.println(cur[4]);
   } else if (cmd == "h") {
     goHome();
     printState();
   } else if (cmd == "p") {
     printState();
   } else {
-    Serial.println("명령: a1 45 / a2 90 / a3 -90 / a4 -30 / h / p");
+    Serial.println("명령: a1 45 / a2 90 / a3 -90 / a4 -30 / g 1300 / h / p");
   }
 }
