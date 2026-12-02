@@ -228,7 +228,7 @@ void setup() {
   pwm.begin(); pwm.setOscillatorFrequency(27000000); pwm.setPWMFreq(50);
   for (int c = 0; c < 4; c++) { setRaw(c, angleToPulse(c, HOME_DEG[c])); delay(500); }
   setRaw(4, GRIP_OPEN);
-  Serial.println(F("07_ik_move 준비.  c 150 0 0 (계산만) / m 150 0 0 (이동) / t 61 / v 10 / g 1300 / l / s / w / z / h / p"));
+  Serial.println(F("06_ik_move 준비.  c 150 0 0 (계산만) / m 150 0 0 (이동) / t 61 / v 10 / g 1300 / l / s / w / z / h / p"));
   printState();
 }
 
