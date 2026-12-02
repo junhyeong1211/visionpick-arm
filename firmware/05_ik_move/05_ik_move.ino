@@ -1,5 +1,5 @@
 // ============================================================
-// 06_ik_move.ino   (폴더 이름도 06_ik_move)
+// 05_ik_move.ino   (폴더 이름도 05_ik_move)
 // 목적: 좌표(x, y, z mm)를 입력하면 IK로 각도를 계산해 펜 끝(TCP)을 그 점으로 보낸다
 // 날짜: 2026-12-02 (직선 l, 별 s, 점 잇기 w 추가)
 // 보정값: docs/calibration.md (11/29), J3는 -110도까지 높이로 확인 (12/02)
@@ -228,7 +228,7 @@ void setup() {
   pwm.begin(); pwm.setOscillatorFrequency(27000000); pwm.setPWMFreq(50);
   for (int c = 0; c < 4; c++) { setRaw(c, angleToPulse(c, HOME_DEG[c])); delay(500); }
   setRaw(4, GRIP_OPEN);
-  Serial.println(F("06_ik_move 준비.  c 150 0 0 (계산만) / m 150 0 0 (이동) / t 61 / v 10 / g 1300 / l / s / w / z / h / p"));
+  Serial.println(F("05_ik_move 준비.  c 150 0 0 (계산만) / m 150 0 0 (이동) / t 61 / v 10 / g 1300 / l / s / w / z / h / p"));
   printState();
 }
 

@@ -90,7 +90,7 @@ HUSKYLENS → Arduino I2C (0x32, 연동 예정)
 | 관절 보정값 | [docs/calibration.md](docs/calibration.md) · [보정 데이터 CSV](docs/data/servo-calibration-2026-11-29.csv) |
 | 배선 | [docs/wiring.md](docs/wiring.md) |
 | FK 검증 데이터 | [docs/data/fk-verification-2026-12-02.csv](docs/data/fk-verification-2026-12-02.csv) |
-| 펌웨어 | [01 HUSKYLENS 색 필터](firmware/01_huskylens_color_filter) · [02 티칭 Pick & Place v1.1](firmware/02_pick_place_v1_1) · [03 그리퍼 튜닝](firmware/03_gripper_tune) · [04 각도 테스트](firmware/04_angle_test) · [07 IK 이동·그리기](firmware/06_ik_move) |
+| 펌웨어 | [01 HUSKYLENS 색 필터](firmware/01_huskylens_color_filter) · [02 티칭 Pick & Place v1.1](firmware/02_pick_place_v1_1) · [03 그리퍼 튜닝](firmware/03_gripper_tune) · [04 각도 테스트](firmware/04_angle_test) · [05 IK 이동·그리기](firmware/05_ik_move) |
 | 기구학 계산 (Python) | [tools/kinematics](tools/kinematics) |
 | CAD | [cad/fusion](cad/fusion) · [내보내기 체크리스트](cad/EXPORT_CHECKLIST_2026-11-23.md) |
 
