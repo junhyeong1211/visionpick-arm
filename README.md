@@ -7,7 +7,7 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
 > 개인 R&D 프로젝트 · 개발 기간 **2026-10-21 ~ 2026-12월(목표)** (최초 목표 11/30에서 연기)  
 > 이제 좌표(mm)를 입력하면 IK로 관절 각도를 계산해 그 위치로 이동한다. 다음 단계는 사람 대신 **HUSKYLENS가 좌표를 알려주는 것**이다.
 
-![2026-12-02 Plan A 배선 후 로봇팔](media/photos/2026-12-02_planA-wiring-overview.jpg)
+![2026-12-02 Plan A 배선 후 로봇팔](media/photos/2026-12-02_planA-wiringoverview.jpg)
 
 ## 1. 프로젝트 목표
 
