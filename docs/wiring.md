@@ -4,7 +4,7 @@
 
 서보 전원은 **WAGO 버스에서 직접**, PCA9685는 **신호와 공통 GND만** 담당한다. 서보 전류가 PCA9685 기판 패턴을 지나지 않게 하는 것이 목적이다.
 
-![Plan A 배선 전경](../media/photos/2026-12-02_planA-wiring-overview.jpg)
+![Plan A 배선 전경](../media/photos/2026-12-02_planA-wiringoverview.jpg)
 
 ## 전체 연결
 

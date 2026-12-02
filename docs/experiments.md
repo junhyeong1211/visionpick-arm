@@ -607,7 +607,7 @@ G_tip = 34 - 40[sin(theta1) - sin(theta2)] - 2[cos(theta1) + cos(theta2)]
 | [서보/기둥 근접](../media/photos/2026-11-14_j1-mg996r-bracket-inserts-detail.jpg) | MG996R 장착 및 상부 황동색 나사산 부품 관찰 | 상·하 모든 인서트 설치·인발강도 미확정 |
 | [도색 기둥](../media/photos/2026-11-14_j1-support-posts-paint-drying.jpg) | 검정색 지지 기둥 도색 진행 | 도료 경화·치수 변화·강도 미시험 |
 | [서보혼](../media/photos/2026-11-14_j1-six-arm-plastic-servo-horn.jpg) | 구멍이 여러 개 있는 6방향 플라스틱 혼 존재 | Ø1.49mm 기존 실측과 출력 홀 정렬 여부는 재검증 |
-| [J2 CAD 참고](../media/photos/2026-11-14_j2-opposite-pivot-cad-reference.jpg) | 종동측 J2 링크의 중심/반대편 축 위치를 CAD 화면으로 볼 수 있음 | 실제 M3 축·부싱/너트 체결 미검증 |
+| [J2 CAD 참고](../media/photos/2026-11-14_j2-opposite-pivot-cad-reference.jpg.png) | 종동측 J2 링크의 중심/반대편 축 위치를 CAD 화면으로 볼 수 있음 | 실제 M3 축·부싱/너트 체결 미검증 |
 | [J2 실물 참고](../media/photos/2026-11-14_j2-shoulder-plate-fitup-wip.jpg) | J2 골드/블랙 출력 부품의 실물 맞대기 | 실제 토크 구동·최종 체결 미검증 |
 
 **원칙:** 사용자가 11/14에 사진을 공유한 날짜와 각 사진의 실제 촬영 날짜는 다를 수 있다. 메이커스페이스 사진도 제공일 기준 이름으로 보관하며 촬영일을 단정하지 않는다.
@@ -874,7 +874,7 @@ IK 기준 변환: `θ1 = atan2(y, x)`, `r' = √(x²+y²) − 35`, `z' = z − 9
 - **퓨즈 정격 재확인 필요:** 새로 구매한 블레이드 퓨즈는 3A(메인 사용 불가). 메인에는 10A 퓨즈 사용
 - 전압은 멀티미터 평균값만 확인. 5관절 동시 가속 시 순간 강하 미측정
 - 서보 버스 쪽 콘덴서 없음. 리셋·떨림이 생기면 PCA V+ ↔ WAGO +B를 22AWG로 연결해 기판 콘덴서를 버스에 다시 연결할 예정
-- 실물 사진: [`media/photos/2026-12-02_planA-wiring-overview.jpg`](../media/photos/2026-12-02_planA-wiring-overview.jpg)
+- 실물 사진: [`media/photos/2026-12-02_planA-wiringoverview.jpg`](../media/photos/2026-12-02_planA-wiringoverview.jpg)
 
 ---
 
