@@ -58,11 +58,29 @@ PC ── USB ── Arduino UNO ── I2C ── PCA9685
 3. 커넥터에 남은 빨강·검정 토막은 바짝 자르고 절연테이프로 덮는다 (PCA V+와 GND 합선 방지)
 4. 연장선 색은 서보와 다름: **주황↔흰, 빨강↔빨강, 갈색↔검정**
 
+## HUSKYLENS 연결 (2026-12-04)
+
+PCA9685 오른쪽 헤더가 납땜되어 있지 않아 HUSKYLENS는 UNO에 직접 연결한다. I2C 주소가 달라(PCA 0x40, HUSKYLENS 0x32) 같은 SDA/SCL을 공유해도 된다.
+
+| HUSKYLENS 선 | UNO | 확인 방법 |
+|---|---|---|
+| 초록 (T = SDA) | SDA (디지털 헤더 끝, AREF 바로 위) | — |
+| 파랑 (R = SCL) | SCL (디지털 헤더 맨 끝) | — |
+| 검정 (GND) | ICSP GND (아래 줄 한쪽 끝) | 전원 끈 상태에서 AREF 옆 GND와 도통 검사 |
+| 빨강 (5V) | ICSP 5V (GND와 같은 줄 반대쪽 끝) | USB만 연결하고 GND 기준 4.7 ~ 5.1 V 측정 후 연결 |
+
+- HUSKYLENS 설정: Protocol Type = I2C
+- 서보용 6 V(WAGO)에서 전원을 따지 않는다 (HUSKYLENS는 3.3 ~ 5 V)
+- 참고 그림: [`media/figures/2026-12-04_huskylens-icsp-wiring-guide.jpg`](../media/figures/2026-12-04_huskylens-icsp-wiring-guide.jpg)
+- 나중에: PCA9685 오른쪽 헤더 납땜 후 그쪽으로 옮기면 배선이 단순해짐
+
 ## 전원 순서
 
 | 켤 때 | 끌 때 |
 |---|---|
 | 어댑터 → USB → 스위치 ON | `h`(HOME) → 스위치 OFF → USB |
+
+정전 등으로 갑자기 꺼졌다면: 스위치 OFF → 팔·카메라 충돌 확인 → 팔을 HOME 근처로 손으로 천천히 세움 → 위 순서로 다시 켬
 
 서보 전원을 먼저 끄고 아두이노를 나중에 끈다. 반대로 하면 신호가 끊긴 순간 서보가 튈 수 있다.
 
