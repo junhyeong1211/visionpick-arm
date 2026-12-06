@@ -9,14 +9,12 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
 
 <table>
   <tr>
-    <td><img src="media/gif/2026-12-06_sort-demo-1.gif" width="260" alt="분류 시연 1"></td>
-    <td><img src="media/gif/2026-12-06_sort-demo-2.gif" width="260" alt="분류 시연 2"></td>
-    <td><img src="media/gif/2026-12-06_sort-demo-3.gif" width="260" alt="분류 시연 3"></td>
+    <td><img src="media/gif/2026-12-06_sort-demo-1.gif" width="380" alt="분류 시연 1"></td>
+    <td><img src="media/gif/2026-12-06_sort-demo-2.gif" width="380" alt="분류 시연 2"></td>
   </tr>
   <tr>
-    <td align="center">인식 → 집기</td>
-    <td align="center">색별 자리로 이동</td>
-    <td align="center">놓기 → 다음 대기</td>
+    <td align="center">빨강·파랑 중 빨강을 집어 오른쪽 자리에</td>
+    <td align="center">남은 파랑을 집어 왼쪽 자리에</td>
   </tr>
 </table>
 
