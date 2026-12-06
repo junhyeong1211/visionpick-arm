@@ -18,7 +18,9 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
   </tr>
 </table>
 
-![작업대 전경: 로봇팔, 위에 고정한 HUSKYLENS, 9점 보정 종이](media/photos/2026-12-06_setup-overview-top.jpg)
+| Fusion 360 설계 | 실물 |
+|---|---|
+| <img src="media/photos/2026-12-06_cad-final-assembly.jpg" height="420" alt="CAD 최종 조립"> | <img src="media/photos/2026-11-21_arm-overview-clean.jpg" height="420" alt="완성된 로봇팔"> |
 
 ## 핵심 결과
 
@@ -56,6 +58,8 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
  → 집기 → 빨강은 오른쪽, 파랑은 왼쪽 자리에 놓기 (먼 자리부터) → 다시 대기
 ```
 
+![작업대 전경: 로봇팔, 위에 고정한 HUSKYLENS, 9점 보정 종이](media/photos/2026-12-06_setup-overview-top.jpg)
+
 | HUSKYLENS 화면 (빨강 ID1 · 파랑 ID2) | 시리얼 로그 |
 |---|---|
 | ![HUSKYLENS 화면](media/photos/2026-12-06_huskylens-screen-id1-id2.jpg) | ![시리얼 로그](media/photos/2026-12-06_sort-serial-log.png) |
@@ -79,6 +83,10 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
 - J1: Base_Fixed Ø160 mm, 지지 기둥 Ø12 × h37 mm, Base_Rotating Ø110 mm, 사각 턴테이블 베어링 (약 71.8 × 71.8 mm)
 - J5: SG90 링크식 2지 그리퍼, 스펀지 패드. 놓기 직전 신호를 잠깐 끊어 스톨을 풀고 연다
 - 3D 프린팅: 메이커스페이스 무료 이용, PLA+, 검정·금색 도색
+
+| J5 그리퍼 (SG90 + 링크) | J3 팔꿈치 · J4 손목 | 출력·도색한 부품 |
+|---|---|---|
+| ![그리퍼](media/photos/2026-12-06_j5-gripper-closeup.jpg) | ![팔꿈치·손목](media/photos/2026-12-06_j3-j4-elbow-wrist-closeup.jpg) | ![부품](media/photos/2026-11_printed-parts-painted.jpg) |
 
 ## 4. 전원 및 제어
 
@@ -121,6 +129,10 @@ PC ─USB─ Arduino UNO ─I2C─ PCA9685 (0x40) ─PWM 신호선만─ 서보 
 | 12/03 | 별 그리기 시도 → 중단, 좌표 집기로 전환 |
 | 12/04 | HUSKYLENS 수직 장착, 9점 보정, 자동 집기 첫 성공 |
 | 12/06 | 색 분류 10/10, 전원 이음부 WAGO 교체 → **시즌 1 완료** |
+
+| 11/25 첫 티칭 Pick & Place | 12/06 색 분류 시작 (빨강·파랑 동시 인식) |
+|---|---|
+| <img src="media/photos/2026-11-25_first-teaching-pick.jpg" height="380" alt="첫 티칭 집기"> | <img src="media/photos/2026-12-06_sort-start-red-blue-detected.jpg" height="380" alt="색 분류 시작"> |
 
 ## 7. 자료
 
