@@ -36,6 +36,15 @@ Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
 | FK 손목 위치 오차 (4자세) | **≤ 2.6 mm** | [EXP-020](docs/experiments.md) |
 | 관절 보정 오차 (각도 ↔ 펄스) | 0.5 ~ 1.6° | [EXP-015](docs/experiments.md) |
 
+## 직접 한 일 · My contribution
+
+- **기구 설계**: Fusion 360으로 4축 팔 + 그리퍼 설계, 출력, 도색, 조립 (Mechanical design to assembly)
+- **기구학**: FK/IK를 Python으로 유도하고 Arduino로 포팅, 실물 오차 ≤ 2.6 mm 검증 (Kinematics)
+- **비전 보정**: 9점 보정으로 픽셀 → mm 변환, 평균 1.8 mm (Camera calibration)
+- **전원·제어 설계**: 서보 전원을 제어 보드에서 분리한 6V 10A 버스 + 퓨즈 (Power architecture)
+- **펌웨어**: 단계별 펌웨어 01~09, 최종 색 분류 자동 모드 (Firmware)
+- **실험 기록**: EXP-001~026, 모든 수치에 출처와 시험 조건 명시 (Test-driven documentation)
+
 ## 1. 프로젝트 목표
 
 30 × 30 × 30 mm 빨강/파랑 블록을 HUSKYLENS 내장 **Color Recognition**으로 인식하고, 영상 픽셀 좌표를 작업대 좌표로 보정한 뒤, Arduino C++로 **접근 → 파지 → 이동 → 놓기**를 자동 수행하는 **4축 로봇팔 + 1축 그리퍼**를 개발한다.
@@ -159,6 +168,7 @@ PC ─USB─ Arduino UNO ─I2C─ PCA9685 (0x40) ─PWM 신호선만─ 서보 
 - 그리퍼 수직 조건에서 바닥 높이 도달 반경이 약 145 ~ 178 mm로 좁다
 - 2D 카메라 + 고정 높이 가정, 정지 물체만 집는다
 - 사이클 시간·놓인 위치 오차는 미측정
+- 시즌 2 진행 중 → [visionpick-arm-s2](https://github.com/junhyeong1211/visionpick-arm-s2)
 
 → **시즌 2:** 피드백 서보 + ROS 2 / MoveIt 2 기반으로 움직이는 물체를 다루는 과제로 확장. 시즌 1 팔은 비교 기준으로 유지한다. 자세한 내용: [docs/retrospective.md](docs/retrospective.md)
 
