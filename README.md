@@ -1,5 +1,10 @@
 # VisionPick Arm
 
+> **TL;DR** — A 4-DOF robotic arm that finds red/blue cubes with a camera and sorts them by color.
+> Designed, printed, wired and programmed solo in 47 days (2026-10-21 → 12-06).
+> **Results:** color sort 10/10 · camera calibration 1.8 mm avg / 2.9 mm max · FK error ≤ 2.6 mm · joint calibration 0.5–1.6°.
+> Season 2 (moving-object grasping with ROS 2): [visionpick-arm-s2](https://github.com/junhyeong1211/visionpick-arm-s2)
+
 **Vision-Guided Pick & Place Robotic Arm**  
 Arduino C++ · PCA9685 · HUSKYLENS 1 · Fusion 360 · PLA+ 3D Printing
 
